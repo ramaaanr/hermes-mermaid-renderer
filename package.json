@@ -1,0 +1,21 @@
+{
+  "name": "hermes-mermaid-renderer",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Small, agent-friendly Markdown to Mermaid PNG renderer for Hermes.",
+  "type": "module",
+  "engines": {
+    "node": ">=22.13.0"
+  },
+  "bin": {
+    "mermaid-renderer": "./src/cli.js"
+  },
+  "scripts": {
+    "render": "node ./src/cli.js render",
+    "test": "node --test",
+    "check": "node --check ./src/cli.js && node --check ./src/parser.js && node --check ./src/renderer.js"
+  },
+  "dependencies": {
+    "@mermaid-js/mermaid-cli": "12.2.0"
+  }
+}
